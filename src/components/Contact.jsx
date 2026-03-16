@@ -18,7 +18,7 @@ function useReveal(dir = '') {
 
 const contactDetails = [
   { icon: MapPin, label: 'Office', value: '4th Floor, Prestige Tower, MG Road, Pune 411001' },
-  { icon: Phone,  label: 'Phone',  value: '+91 98765 43210' },
+  { icon: Phone,  label: 'Phone',  value: '+91 11111 11111' },
   { icon: Mail,   label: 'Email',  value: 'hello@novara.in' },
 ];
 

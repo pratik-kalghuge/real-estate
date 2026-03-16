@@ -72,7 +72,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-4">
             <a href="tel:+919876543210" className="flex items-center gap-2 text-[13px] text-[#5C5750] hover:text-[#2A5C45] transition-colors no-underline">
               <Phone size={14} />
-              +91 98765 43210
+              +91 11111 11111
             </a>
             <a
               href="#contact"
